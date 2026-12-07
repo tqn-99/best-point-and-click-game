@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Last Light of Cape Morrow — a point and click mystery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #0a0e1a; height: 100%; overflow: hidden; }
+  #stage { display: block; margin: 0 auto; background: #0a0e1a; cursor: default; }
+  #hint { position: fixed; left: 50%; bottom: 6px; transform: translateX(-50%);
+    color: #8fa3c8; font: 12px/1.4 Georgia, serif; letter-spacing: .04em;
+    opacity: .7; pointer-events: none; white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720"></canvas>
+<div id="hint">click a glowing spot to walk there &amp; use it &middot; click an inventory item, then a spot, to use it there</div>
+<script src="src/state.js"></script>
+<script src="src/art.js"></script>
+<script src="src/dialogue.js"></script>
+<script src="src/scenes.js"></script>
+<script src="src/puzzles.js"></script>
+<script src="src/inventory.js"></script>
+<script src="src/input.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
